@@ -1,0 +1,32 @@
+{
+	"name": "Legend of the Red Dragon",
+	"short_name": "LORD",
+	"description": "A modern web recreation of the classic BBS door game Legend of the Red Dragon, with the original campaign and the all-new Mate's Revenge storyline.",
+	"start_url": "/",
+	"scope": "/",
+	"display": "standalone",
+	"background_color": "#0a0604",
+	"theme_color": "#1a0f08",
+	"orientation": "portrait",
+	"categories": ["games", "entertainment"],
+	"icons": [
+		{
+			"src": "/icon-192.svg",
+			"sizes": "192x192",
+			"type": "image/svg+xml",
+			"purpose": "any"
+		},
+		{
+			"src": "/icon-512.svg",
+			"sizes": "512x512",
+			"type": "image/svg+xml",
+			"purpose": "any maskable"
+		},
+		{
+			"src": "/favicon.svg",
+			"sizes": "any",
+			"type": "image/svg+xml",
+			"purpose": "any"
+		}
+	]
+}

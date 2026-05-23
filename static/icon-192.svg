@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+	<title>LORD</title>
+	<defs>
+		<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+			<stop offset="0" stop-color="#1f0f08" />
+			<stop offset="1" stop-color="#0a0604" />
+		</linearGradient>
+		<linearGradient id="dragon" x1="0" y1="0" x2="0" y2="1">
+			<stop offset="0" stop-color="#d4a84a" />
+			<stop offset="0.6" stop-color="#b85c3c" />
+			<stop offset="1" stop-color="#5a1a1a" />
+		</linearGradient>
+	</defs>
+	<rect width="192" height="192" fill="url(#bg)" />
+	<g transform="translate(96 96) scale(0.9) translate(-128 -128)">
+		<g fill="url(#dragon)" stroke="#3a1a0a" stroke-width="1.6">
+			<path
+				d="M128 28c-22 12-34 30-34 56 0 14 6 26 14 32l-12 14 22 4-6 16 22-8c4 14 12 26 22 26s4-14 4-26l22 8-6-16 22-4-12-14c8-6 14-18 14-32 0-26-12-44-34-56-22 0-22 0-38 0z"
+			/>
+			<circle cx="118" cy="74" r="4.5" fill="#1a0f08" />
+			<circle cx="138" cy="74" r="4.5" fill="#1a0f08" />
+		</g>
+		<path d="M114 100l28 0 -8 14 -12 0z" fill="#1a0f08" />
+	</g>
+</svg>

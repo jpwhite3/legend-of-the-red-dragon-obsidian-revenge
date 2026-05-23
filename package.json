@@ -1,0 +1,48 @@
+{
+	"name": "legend-of-the-red-dragon",
+	"description": "A modern web recreation of the classic BBS door game Legend of the Red Dragon",
+	"private": true,
+	"version": "0.1.0",
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"preview:deploy": "vite build && vite preview --host 0.0.0.0 --port 4173",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+		"format": "prettier --write .",
+		"format:check": "prettier --check .",
+		"test": "vitest run",
+		"test:watch": "vitest",
+		"test:e2e": "playwright test",
+		"port:content": "node scripts/port-content.mjs"
+	},
+	"dependencies": {
+		"howler": "^2.2.4",
+		"idb-keyval": "^6.2.2",
+		"zod": "^3.24.1"
+	},
+	"devDependencies": {
+		"@playwright/test": "^1.50.1",
+		"@sveltejs/adapter-static": "^3.0.8",
+		"@sveltejs/kit": "^2.57.0",
+		"@sveltejs/vite-plugin-svelte": "^7.0.0",
+		"@tailwindcss/vite": "^4.0.6",
+		"@testing-library/svelte": "^5.2.6",
+		"@types/howler": "^2.2.12",
+		"@types/node": "^25.6.0",
+		"fake-indexeddb": "^6.2.5",
+		"jsdom": "^26.0.0",
+		"mdsvex": "^0.12.3",
+		"prettier": "^3.4.2",
+		"prettier-plugin-svelte": "^3.3.3",
+		"svelte": "^5.55.2",
+		"svelte-check": "^4.4.6",
+		"tailwindcss": "^4.0.6",
+		"typescript": "^6.0.2",
+		"vite": "^8.0.7",
+		"vitest": "^3.0.5"
+	}
+}

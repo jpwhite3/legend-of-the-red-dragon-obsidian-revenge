@@ -1,0 +1,19 @@
+.svelte-kit
+.vscode
+build
+dist
+node_modules
+package-lock.json
+reference
+playwright-report
+test-results
+
+# Auto-generated content tables — keep them stable so diffs are minimal
+# and the extractor stays the source of truth.
+src/lib/content/armor.ts
+src/lib/content/companions.ts
+src/lib/content/creatures.ts
+src/lib/content/masters.ts
+src/lib/content/mounts.ts
+src/lib/content/titles.ts
+src/lib/content/weapons.ts
